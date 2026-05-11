@@ -1,0 +1,75 @@
+name: CI
+
+# Runs on every push and on every pull request targeting main.
+# Fails the PR if typecheck, lint, or build fail.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    name: Typecheck + lint + build
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Lint
+        run: npm run lint
+
+      # Guard against the partial-generateStaticParams SSG pitfall.
+      # See docs/CONVENTIONS.md and docs/DECISIONS.md (ADR-010).
+      #
+      # Any nested dynamic storefront route (e.g. [locale]/product/
+      # [slug]) that returns generateStaticParams with only { locale }
+      # gets classified by Next.js 16 as SSG-eligible, then 500s at
+      # runtime when next-intl's setRequestLocale calls headers()
+      # inside the static-generation context.
+      #
+      # Either return the full (locale x slug) matrix, or omit the
+      # function entirely. This step targets nested dynamic routes
+      # only — single-segment routes like /[locale]/about may use
+      # routing.locales.map((locale) => ({ locale })) safely.
+      - name: Guard against partial generateStaticParams on nested dynamic routes
+        shell: bash
+        run: |
+          NESTED=$(find 'src/app/(storefront)/[locale]' -type f -name 'page.tsx' | while read f; do
+            rel="${f#src/app/(storefront)/[locale]/}"
+            case "$rel" in
+              *'['*) echo "$f" ;;
+            esac
+          done)
+          FAILED=0
+          for f in $NESTED; do
+            if grep -qE 'routing\.locales\.map' "$f"; then
+              echo "::error file=$f::Partial generateStaticParams on a nested dynamic route. See docs/CONVENTIONS.md and ADR-010 in docs/DECISIONS.md."
+              FAILED=1
+            fi
+          done
+          if [ "$FAILED" = "1" ]; then
+            exit 1
+          fi
+          echo "Guard OK: no nested dynamic routes have routing.locales.map"
+
+      - name: Build
+        run: npm run build
+        env:
+          # Dummy secret so the production-like boot check passes during
+          # CI. Never reuse this string anywhere real.
+          PAYLOAD_SECRET: ci-dummy-secret-do-not-use-in-any-real-environment
+          NEXT_PUBLIC_SITE_URL: http://localhost:3000
