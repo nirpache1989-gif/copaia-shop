@@ -1,0 +1,321 @@
+{
+  "common": {
+    "shopName": "Copaia",
+    "tagline": "Bilingual commerce, RTL-first",
+    "skipToContent": "Skip to main content",
+    "loading": "Loading...",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backToHome": "Back to home"
+  },
+  "theme": {
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "natural": "Natural",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart",
+    "account": "My account",
+    "search": "Search",
+    "language": "Language"
+  },
+  "marquee": {
+    "bannerLine": "Free shipping over ₪200 · 30-day returns · Hand-wrapped orders · Ships within 2 days"
+  },
+  "layout": {
+    "soundPillLabelIdle": "ambient sound",
+    "soundPillLabelPlaying": "ambience on"
+  },
+  "home": {
+    "heroEyebrow": "Open-source · Bilingual",
+    "heroHeadline": "Bilingual commerce, RTL-first",
+    "heroSubheadline": "An open-source e-commerce starter for bilingual shops",
+    "heroPoetic": "A small shop of products I actually love — chosen by one hand, for a gentle ritual and a quiet routine.",
+    "heroCta": "Discover the shop",
+    "heroSecondaryCta": "Our story",
+    "sectionsComingSoon": "The shop is opening soon",
+    "featuredEyebrow": "Hand-picked",
+    "featuredHeadline": "Our favorites",
+    "featuredSubheadline": "The products I love most, carefully chosen for you",
+    "seeAll": "See all",
+    "categoriesEyebrow": "Find your fit",
+    "categoriesHeadline": "Categories",
+    "hero": {
+      "kicker": "A small apothecary, grown slowly",
+      "title1": "Wellness that",
+      "title2": "grows",
+      "title3": "with you.",
+      "lead": "Small-batch, hand-curated wellness formulas. Every product is selected with care, packed by hand, and shipped across the country.",
+      "cta1": "Shop the apothecary",
+      "cta2": "Read our story",
+      "handwrittenNote": "hand-wrapped",
+      "statYears": "Years tending",
+      "statProducts": "Living formulas",
+      "statHands": "Tended by",
+      "plateTag": "SIGNATURE · 2026",
+      "badgeNatural": "100% natural",
+      "badgeSmallBatch": "small-batch",
+      "visualNote": "from the kitchen, with love —"
+    },
+    "featured": {
+      "kicker": "Now in season",
+      "title1": "This",
+      "titleItalic": "week's",
+      "title2": "harvest",
+      "lead": "Eight small-batch favorites, stocked fresh and tied with twine.",
+      "seeAll": "See all",
+      "cardAdd": "Add"
+    },
+    "categoryGarden": {
+      "kicker": "Browse the garden",
+      "title": "Categories",
+      "itemsLabel": "items"
+    },
+    "story": {
+      "kicker": "Hand-tended catalog",
+      "title1": "One",
+      "titleItalic": "gardener,",
+      "title2": "eight hundred kinds of patience.",
+      "p1": "A small workshop, a careful catalog. Every product is selected, tested, and packed by hand before it goes out the door. Slow on purpose.",
+      "p2": "We never rush a formula. Ingredients are foraged or sourced from small Israeli producers, mixed in batches of forty, and rested for two weeks before labeling.",
+      "readMore": "Read the long version"
+    },
+    "ingredients": {
+      "kicker": "What grows inside",
+      "title": "Four ingredients we come back to",
+      "aloeName": "Aloe barbadensis",
+      "aloeDesc": "Cold-pressed within 6 hours of harvest. The backbone of half the shop.",
+      "honeyName": "Wildflower honey",
+      "honeyDesc": "From three small apiaries in the Galilee. Clear, slow, never heated.",
+      "propolisName": "Raw propolis",
+      "propolisDesc": "The bees' own pharmacy. We tincture it ourselves.",
+      "oliveName": "Ancient olive",
+      "oliveDesc": "Single-grove oil, pressed at 27°C to keep the phenols living."
+    },
+    "quotes": {
+      "kicker": "From the garden notebook",
+      "q1": {
+        "text": "The aloe heat lotion saved my mother's shoulders. I've re-ordered four times this year.",
+        "who": "Noa B.",
+        "where": "Haifa · since 2019"
+      },
+      "q2": {
+        "text": "It feels like the package was wrapped by hand in a small workshop. That is exactly what happened.",
+        "who": "Liran K.",
+        "where": "Customer since 2022"
+      },
+      "q3": {
+        "text": "The Galilee honey is the best thing in my pantry. Full stop.",
+        "who": "Dana S.",
+        "where": "Jerusalem · since 2020"
+      }
+    }
+  },
+  "trustBar": {
+    "natural": "100% natural",
+    "curated": "Carefully curated",
+    "shipping": "Shipping worldwide",
+    "personal": "Personal guidance"
+  },
+  "shop": {
+    "title": "The shop",
+    "subtitle": "{count} products",
+    "comingSoon": "The shop is opening soon",
+    "description": "Browse the curated catalog of natural wellness products.",
+    "filterAll": "All",
+    "empty": "No products match this filter"
+  },
+  "product": {
+    "aboutThisProduct": "About this product",
+    "addToCart": "Add to cart",
+    "addToBag": "Add to bag",
+    "newArrival": "new arrival",
+    "outOfStock": "Out of stock",
+    "galleryThumbLabel": "Image {index}",
+    "galleryMainLabel": "Main product image"
+  },
+  "cart": {
+    "title": "Shopping cart",
+    "empty": "Your cart is empty",
+    "browseShop": "Browse the shop",
+    "addToCart": "Add to cart",
+    "added": "Added",
+    "remove": "Remove",
+    "subtotal": "Subtotal",
+    "shippingCalculated": "Shipping calculated at checkout",
+    "summary": "Order summary",
+    "viewCart": "View cart",
+    "checkout": "Checkout",
+    "increaseQty": "Increase quantity of {item}",
+    "decreaseQty": "Decrease quantity of {item}",
+    "removeFromCart": "Remove {item} from cart"
+  },
+  "testimonials": {
+    "eyebrow": "Customer love",
+    "heading": "Thank you, from the heart",
+    "subheading": "A handful of customers who have been with us for months, and years",
+    "t1": {
+      "name": "Sample Reviewer A.",
+      "city": "Customer since 2020",
+      "quote": "Excellent products and a personal touch I have not found elsewhere. I keep coming back."
+    },
+    "t2": {
+      "name": "Sample Reviewer B.",
+      "city": "Customer since 2021",
+      "quote": "Found exactly what I was looking for, with a clear, detailed explanation of every product."
+    },
+    "t3": {
+      "name": "Sample Reviewer C.",
+      "city": "Customer since 2022",
+      "quote": "The product I received changed my daily routine. Thank you for the recommendation."
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contactInfo": "Contact info",
+    "email": "Email",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "shippingAddress": "Shipping address",
+    "street": "Street address",
+    "city": "City",
+    "postalCode": "Postal code",
+    "country": "Country",
+    "shippingMethod": "Shipping method",
+    "noShippingForRegion": "No shipping options found for this region. Please contact us.",
+    "free": "Free",
+    "orderSummary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "placeOrder": "Place order",
+    "processing": "Processing...",
+    "mockNotice": "Dev mode: no real charge. When a payment gateway is connected, the payment will go through it.",
+    "emptyCart": "Your cart is empty",
+    "genericError": "Something went wrong. Please try again."
+  },
+  "success": {
+    "heading": "Thank you for your order!",
+    "subheading": "We've received your order. A confirmation has been sent to your email.",
+    "orderNumber": "Order number",
+    "orderSummary": "Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "continueShopping": "Continue shopping",
+    "backToShop": "Back to shop",
+    "noOrder": "Order not found"
+  },
+  "about": {
+    "title": "About",
+    "heading": "Copaia — natural wellness from the heart",
+    "body": "Copaia is an open-source bilingual e-commerce template. Use it as a starting point for your own shop. Every page, label, and image is yours to customize.",
+    "moreComingSoon": "More details coming soon"
+  },
+  "contact": {
+    "title": "Contact",
+    "heading": "We're happy to help",
+    "body": "Questions about a product, advice, or a custom request? Use the form below or send a message directly.",
+    "whatsapp": "Send a WhatsApp message",
+    "email": "Send an email",
+    "phone": "Call",
+    "comingSoon": "A contact form is coming soon"
+  },
+  "footer": {
+    "allRightsReserved": "All rights reserved",
+    "brandBlurb": "An open-source bilingual e-commerce starter on Next.js, Payload, and Tailwind.",
+    "shop": "Shop",
+    "customerService": "Customer service",
+    "information": "Information",
+    "support": "Support",
+    "social": "Follow us",
+    "newsletterHeading": "Join the list",
+    "newsletterBody": "Occasional product updates and shop news. No noise, no spam.",
+    "newsletterComingSoon": "Newsletter signup coming soon 🌿",
+    "madeSlowly": "Made slowly"
+  },
+  "auth": {
+    "login": "Log in",
+    "myAccount": "My account",
+    "adminPanel": "Admin",
+    "logout": "Log out",
+    "loginHeading": "Log in to your account",
+    "loginSubheading": "Welcome back. First time here? Use \"Forgot password\" to set a password for the account that was created automatically at checkout.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "loginButton": "Log in",
+    "loggingIn": "Signing in...",
+    "forgotPasswordCta": "Forgot password",
+    "firstTimeHint": "First time here? Click \"Forgot password\" and we'll send you a link to set your password.",
+    "forgotPasswordHeading": "Reset password",
+    "forgotPasswordSubheading": "Enter your email and we'll send you a link to set a new password.",
+    "forgotPasswordButton": "Send reset link",
+    "forgotPasswordSending": "Sending...",
+    "forgotPasswordSuccess": "If an account with that email exists, we've sent it a reset link. Check your inbox.",
+    "resetPasswordHeading": "Set a new password",
+    "resetPasswordSubheading": "Choose a new password for your account. After saving you'll be signed in immediately.",
+    "newPasswordLabel": "New password",
+    "confirmPasswordLabel": "Confirm password",
+    "resetPasswordButton": "Save and sign in",
+    "resetPasswordSubmitting": "Saving...",
+    "passwordMismatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "invalidCredentials": "Email or password is incorrect",
+    "invalidOrExpiredToken": "This link is invalid or has expired. Request a new one from the \"Forgot password\" page.",
+    "genericError": "Something went wrong. Please try again.",
+    "backToLogin": "Back to login",
+    "alreadyLoggedIn": "Already signed in"
+  },
+  "legal": {
+    "comingSoon": "The legal text is in final review and will appear here shortly. For questions, please reach out via the Contact page.",
+    "terms": {
+      "title": "Terms of Service"
+    },
+    "privacy": {
+      "title": "Privacy Policy"
+    },
+    "shipping": {
+      "title": "Shipping Policy"
+    },
+    "returns": {
+      "title": "Returns & Cancellations"
+    }
+  },
+  "account": {
+    "pageTitle": "My account",
+    "greeting": "Hi {name}",
+    "greetingFallback": "Hi",
+    "myOrders": "My orders",
+    "noOrders": "You haven't placed any orders yet",
+    "browseShopCta": "Browse the shop",
+    "orderNumberLabel": "Order",
+    "orderDate": "Date",
+    "orderTotal": "Total",
+    "viewOrder": "View",
+    "paymentStatusLabel": "Payment",
+    "fulfillmentStatusLabel": "Shipment",
+    "backToAccount": "Back to account",
+    "orderDetailHeading": "Order {orderNumber}",
+    "orderItemsHeading": "Items in this order",
+    "shippingAddressHeading": "Shipping address",
+    "statusTimelineHeading": "Order status",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "profileHeading": "My details",
+    "profileNameLabel": "Name",
+    "profileEmailLabel": "Email",
+    "profilePhoneLabel": "Phone",
+    "profileNoPhone": "—",
+    "logoutButton": "Log out",
+    "loggingOut": "Signing out...",
+    "notFoundHeading": "Order not found",
+    "notFoundBody": "The link may be incorrect, or this order belongs to a different account.",
+    "notFoundCta": "Back to account"
+  }
+}

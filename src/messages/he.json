@@ -1,0 +1,321 @@
+{
+  "common": {
+    "shopName": "קופאה",
+    "tagline": "מסחר דו-לשוני, RTL מלא",
+    "skipToContent": "דלג לתוכן העיקרי",
+    "loading": "טוען...",
+    "close": "סגור",
+    "openMenu": "פתיחת תפריט",
+    "closeMenu": "סגירת תפריט",
+    "backToHome": "חזרה לדף הבית"
+  },
+  "nav": {
+    "home": "בית",
+    "shop": "חנות",
+    "natural": "מוצרי טבע",
+    "about": "עלינו",
+    "contact": "צור קשר",
+    "cart": "עגלה",
+    "account": "החשבון שלי",
+    "search": "חיפוש",
+    "language": "שפה"
+  },
+  "marquee": {
+    "bannerLine": "משלוח חינם מעל ₪200 · החזרות תוך 30 יום · עטיפה ידנית · משלוח תוך יומיים"
+  },
+  "layout": {
+    "soundPillLabelIdle": "צליל סביבתי",
+    "soundPillLabelPlaying": "הסביבה דולקת"
+  },
+  "theme": {
+    "switchToDark": "עבור למצב כהה",
+    "switchToLight": "עבור למצב בהיר"
+  },
+  "home": {
+    "heroEyebrow": "קוד פתוח · דו-לשוני",
+    "heroHeadline": "מסחר דו-לשוני, RTL מלא",
+    "heroSubheadline": "תבנית פתוחת-קוד לחנויות דו-לשוניות",
+    "heroPoetic": "חנות קטנה של מוצרים שאני באמת אוהבת — נבחרים ביד אחת, לטיפוח רך ושגרה נינוחה.",
+    "heroCta": "הכניסה לחנות",
+    "heroSecondaryCta": "קרא/י עלינו",
+    "sectionsComingSoon": "החנות תיפתח בקרוב",
+    "featuredEyebrow": "הבחירות שלי",
+    "featuredHeadline": "המומלצים שלנו",
+    "featuredSubheadline": "המוצרים המובילים שאני אוהבת במיוחד, נבחרו בקפידה עבורך",
+    "seeAll": "לכל המוצרים",
+    "categoriesEyebrow": "מה תרצו לגלות",
+    "categoriesHeadline": "קטגוריות",
+    "hero": {
+      "kicker": "בית מרקחת קטן שצומח לאט",
+      "title1": "בריאות שצומחת",
+      "title2": "אִתָּךְ",
+      "title3": ", יום אחר יום.",
+      "lead": "נוסחאות בריאות נבחרות ביד, במנות קטנות. כל מוצר נבחר בקפידה, נארז ידנית ונשלח לכל הארץ.",
+      "cta1": "לחנות הבית מרקחת",
+      "cta2": "הסיפור שלנו",
+      "handwrittenNote": "עטוף ביד",
+      "statYears": "שנים של טיפוח",
+      "statProducts": "נוסחאות חיות",
+      "statHands": "בידי",
+      "plateTag": "חתום · 2026",
+      "badgeNatural": "100% טבעי",
+      "badgeSmallBatch": "ייצור קטן",
+      "visualNote": "מהמטבח, באהבה —"
+    },
+    "featured": {
+      "kicker": "קטיף השבוע",
+      "title1": "היבול",
+      "titleItalic": "של",
+      "title2": "השבוע",
+      "lead": "שמונה מועדפים בייצור קטן, טריים וקשורים בחוט פשתן.",
+      "seeAll": "לכל המוצרים",
+      "cardAdd": "הוסף"
+    },
+    "categoryGarden": {
+      "kicker": "מטיילים בגן",
+      "title": "קטגוריות",
+      "itemsLabel": "פריטים"
+    },
+    "story": {
+      "kicker": "קטלוג מטופח ביד",
+      "title1": "גננת",
+      "titleItalic": "אחת,",
+      "title2": "שמונה מאות סוגי סבלנות.",
+      "p1": "סדנה קטנה, קטלוג מצומצם. כל מוצר נבחר, נבדק ונארז ביד לפני שהוא יוצא לדרך. לאט בכוונה.",
+      "p2": "אנחנו לא ממהרות עם נוסחה. החומרים נאספים או מגיעים מיצרנים ישראלים קטנים, מעורבבים במנות של ארבעים, ונחים שבועיים לפני התיוג.",
+      "readMore": "הסיפור המלא"
+    },
+    "ingredients": {
+      "kicker": "מה גדל בפנים",
+      "title": "ארבעה חומרים שאנחנו חוזרות אליהם",
+      "aloeName": "אלוורה ברברדנסיס",
+      "aloeDesc": "נסחטת בכבישה קרה תוך 6 שעות מהקטיף. עמוד השדרה של חצי מהחנות.",
+      "honeyName": "דבש פרחי בר",
+      "honeyDesc": "משלוש מכוורות קטנות בגליל. צלול, איטי, לא מחומם.",
+      "propolisName": "פרופוליס גולמי",
+      "propolisDesc": "בית המרקחת של הדבורים. אנחנו מכינות את התמצית בעצמנו.",
+      "oliveName": "זית עתיק",
+      "oliveDesc": "שמן מכרם יחיד, נסחט ב-27°C כדי לשמור על הפנולים חיים."
+    },
+    "quotes": {
+      "kicker": "מיומן הגן",
+      "q1": {
+        "text": "הקרם האלוורה הציל את הכתפיים של אמא שלי. החזרתי כבר ארבע פעמים השנה.",
+        "who": "נועה ב.",
+        "where": "חיפה · לקוחה מ-2019"
+      },
+      "q2": {
+        "text": "נראה כאילו החבילה נארזה ביד בסדנה קטנה. וזה בדיוק מה שקרה.",
+        "who": "לירן ק.",
+        "where": "לקוח/ה מאז 2022"
+      },
+      "q3": {
+        "text": "הדבש מהגליל הוא הדבר הכי טעים שיש לי במטבח. נקודה.",
+        "who": "דנה ש.",
+        "where": "ירושלים · לקוחה מ-2020"
+      }
+    }
+  },
+  "trustBar": {
+    "natural": "100% טבעי",
+    "curated": "מוצרים נבחרים בקפידה",
+    "shipping": "משלוחים לכל הארץ ולחו״ל",
+    "personal": "ייעוץ אישי"
+  },
+  "shop": {
+    "title": "החנות",
+    "subtitle": "{count} מוצרים",
+    "comingSoon": "החנות תיפתח בקרוב",
+    "description": "עיינו בקטלוג המוצרים של מוצרי טבע ובריאות.",
+    "filterAll": "הכל",
+    "empty": "לא נמצאו מוצרים בסינון הזה"
+  },
+  "product": {
+    "aboutThisProduct": "על המוצר",
+    "addToCart": "הוסף לעגלה",
+    "addToBag": "להוסיף לסל",
+    "newArrival": "חדש בחנות",
+    "outOfStock": "אזל מהמלאי",
+    "galleryThumbLabel": "תמונה {index}",
+    "galleryMainLabel": "תמונת המוצר הראשית"
+  },
+  "cart": {
+    "title": "עגלת הקניות",
+    "empty": "העגלה ריקה",
+    "browseShop": "לכל המוצרים",
+    "addToCart": "הוסיפי לעגלה",
+    "added": "נוסף",
+    "remove": "הסר",
+    "subtotal": "סכום ביניים",
+    "shippingCalculated": "עלות המשלוח תחושב בצ׳קאאוט",
+    "summary": "סיכום הזמנה",
+    "viewCart": "צפה בעגלה",
+    "checkout": "לתשלום",
+    "increaseQty": "הוספת יחידה ל{item}",
+    "decreaseQty": "הפחתת יחידה מ{item}",
+    "removeFromCart": "הסרת {item} מהעגלה"
+  },
+  "testimonials": {
+    "eyebrow": "לקוחות מספרות",
+    "heading": "תודה מהלב",
+    "subheading": "חמ״ל של לקוחות שמשתמשות במוצרים כבר חודשים ושנים",
+    "t1": {
+      "name": "מבקר/ת לדוגמה א׳",
+      "city": "לקוח/ה מאז 2020",
+      "quote": "מוצרים מעולים ושירות אישי שלא מצאתי במקום אחר. חוזר/ת שוב ושוב."
+    },
+    "t2": {
+      "name": "מבקר/ת לדוגמה ב׳",
+      "city": "לקוח/ה מאז 2021",
+      "quote": "מצאתי בדיוק את מה שחיפשתי, עם הסבר מפורט וברור על כל מוצר."
+    },
+    "t3": {
+      "name": "מבקר/ת לדוגמה ג׳",
+      "city": "לקוח/ה מאז 2022",
+      "quote": "המוצר ששלחתם שינה לי את השגרה היומית. תודה על ההמלצה המדויקת."
+    }
+  },
+  "checkout": {
+    "title": "תשלום והזמנה",
+    "contactInfo": "פרטי קשר",
+    "email": "אימייל",
+    "fullName": "שם מלא",
+    "phone": "טלפון",
+    "shippingAddress": "כתובת למשלוח",
+    "street": "רחוב ומספר",
+    "city": "עיר",
+    "postalCode": "מיקוד",
+    "country": "מדינה",
+    "shippingMethod": "שיטת משלוח",
+    "noShippingForRegion": "לא נמצאו אפשרויות משלוח לאזור הזה. נא לפנות אלינו.",
+    "free": "חינם",
+    "orderSummary": "סיכום הזמנה",
+    "subtotal": "סכום ביניים",
+    "shipping": "משלוח",
+    "total": "סה״כ לתשלום",
+    "placeOrder": "בצע הזמנה",
+    "processing": "מעבד...",
+    "mockNotice": "מצב פיתוח: אין חיוב אמיתי. כשתוחבר מערכת סליקה התשלום יעבור דרכה.",
+    "emptyCart": "העגלה ריקה",
+    "genericError": "משהו השתבש. נסו שוב בבקשה."
+  },
+  "success": {
+    "heading": "תודה על ההזמנה!",
+    "subheading": "קיבלנו את ההזמנה שלך. אישור נשלח אליך למייל.",
+    "orderNumber": "מספר הזמנה",
+    "orderSummary": "פירוט",
+    "subtotal": "סכום ביניים",
+    "shipping": "משלוח",
+    "total": "סה״כ",
+    "continueShopping": "המשך לקנות",
+    "backToShop": "חזרה לחנות",
+    "noOrder": "לא נמצאה הזמנה"
+  },
+  "about": {
+    "title": "עלינו",
+    "heading": "קופאה — טבע שמגיע מהלב",
+    "body": "Copaia היא תבנית פתוחת-קוד למסחר דו-לשוני. שמשו בה כנקודת התחלה לחנות שלכם. כל עמוד, תווית ותמונה ניתנים להתאמה.",
+    "moreComingSoon": "פרטים נוספים ייווספו בקרוב"
+  },
+  "contact": {
+    "title": "צור קשר",
+    "heading": "נשמח לעזור",
+    "body": "יש שאלה על מוצר, צריכים ייעוץ, או רוצים בקשה מיוחדת? השתמשו בטופס למטה או שלחו הודעה ישירה.",
+    "whatsapp": "שלחו הודעת וואטסאפ",
+    "email": "שלחו מייל",
+    "phone": "התקשרו",
+    "comingSoon": "טופס יצירת קשר יהיה זמין בקרוב"
+  },
+  "footer": {
+    "allRightsReserved": "כל הזכויות שמורות",
+    "brandBlurb": "תבנית פתוחת-קוד למסחר דו-לשוני על Next.js, Payload ו-Tailwind.",
+    "shop": "חנות",
+    "customerService": "שירות לקוחות",
+    "information": "מידע",
+    "support": "תמיכה",
+    "social": "עקבו אחרינו",
+    "newsletterHeading": "הצטרפי לרשימה",
+    "newsletterBody": "עדכוני מוצר וחדשות מהחנות מדי פעם. בלי רעש, בלי ספאם.",
+    "newsletterComingSoon": "הרשמה לניוזלטר תיפתח בקרוב 🌿",
+    "madeSlowly": "נעשה לאט"
+  },
+  "auth": {
+    "login": "כניסה",
+    "myAccount": "החשבון שלי",
+    "adminPanel": "ניהול",
+    "logout": "יציאה",
+    "loginHeading": "כניסה לחשבון",
+    "loginSubheading": "ברוכה הבאה. אם זו הפעם הראשונה שלך, השתמשי ב\"שכחתי סיסמה\" כדי להגדיר סיסמה לחשבון שנוצר אוטומטית בקופה.",
+    "emailLabel": "אימייל",
+    "passwordLabel": "סיסמה",
+    "loginButton": "כניסה",
+    "loggingIn": "מתחברת...",
+    "forgotPasswordCta": "שכחתי את הסיסמה",
+    "firstTimeHint": "פעם ראשונה כאן? לחצי על \"שכחתי את הסיסמה\" ונשלח אליך קישור להגדרת סיסמה.",
+    "forgotPasswordHeading": "איפוס סיסמה",
+    "forgotPasswordSubheading": "הקלידי את האימייל שלך ונשלח אליו קישור להגדרת סיסמה חדשה.",
+    "forgotPasswordButton": "שלחי קישור איפוס",
+    "forgotPasswordSending": "שולחת...",
+    "forgotPasswordSuccess": "אם יש חשבון עם האימייל הזה, שלחנו אליו קישור לאיפוס סיסמה. בדקי את תיבת הדואר.",
+    "resetPasswordHeading": "הגדרת סיסמה חדשה",
+    "resetPasswordSubheading": "בחרי סיסמה חדשה לחשבון שלך. אחרי השמירה תוכלי להיכנס מיד.",
+    "newPasswordLabel": "סיסמה חדשה",
+    "confirmPasswordLabel": "אישור סיסמה",
+    "resetPasswordButton": "שמרי וכנסי",
+    "resetPasswordSubmitting": "שומרת...",
+    "passwordMismatch": "הסיסמאות לא תואמות",
+    "passwordTooShort": "הסיסמה חייבת להיות באורך של 8 תווים לפחות",
+    "invalidCredentials": "האימייל או הסיסמה לא נכונים",
+    "invalidOrExpiredToken": "הקישור לא תקף או שפג תוקפו. בקשי קישור חדש בעמוד \"שכחתי סיסמה\".",
+    "genericError": "משהו השתבש. נסי שוב בבקשה.",
+    "backToLogin": "חזרה לכניסה",
+    "alreadyLoggedIn": "כבר מחוברת"
+  },
+  "legal": {
+    "comingSoon": "התוכן המשפטי נמצא בתהליך עריכה סופי ויעלה כאן בקרוב. לשאלות ניתן לפנות אלינו דרך עמוד \"צור קשר\".",
+    "terms": {
+      "title": "תקנון ותנאי שימוש"
+    },
+    "privacy": {
+      "title": "מדיניות פרטיות"
+    },
+    "shipping": {
+      "title": "מדיניות משלוחים"
+    },
+    "returns": {
+      "title": "מדיניות החזרות וביטולים"
+    }
+  },
+  "account": {
+    "pageTitle": "החשבון שלי",
+    "greeting": "שלום {name}",
+    "greetingFallback": "שלום",
+    "myOrders": "ההזמנות שלי",
+    "noOrders": "עדיין לא ביצעת הזמנה",
+    "browseShopCta": "לכל המוצרים",
+    "orderNumberLabel": "הזמנה",
+    "orderDate": "תאריך",
+    "orderTotal": "סה״כ",
+    "viewOrder": "לצפייה",
+    "paymentStatusLabel": "תשלום",
+    "fulfillmentStatusLabel": "אספקה",
+    "backToAccount": "חזרה לחשבון",
+    "orderDetailHeading": "פרטי הזמנה {orderNumber}",
+    "orderItemsHeading": "פריטים בהזמנה",
+    "shippingAddressHeading": "כתובת למשלוח",
+    "statusTimelineHeading": "מצב ההזמנה",
+    "subtotal": "סכום ביניים",
+    "shipping": "משלוח",
+    "total": "סה״כ",
+    "profileHeading": "הפרטים שלי",
+    "profileNameLabel": "שם",
+    "profileEmailLabel": "אימייל",
+    "profilePhoneLabel": "טלפון",
+    "profileNoPhone": "—",
+    "logoutButton": "יציאה מהחשבון",
+    "loggingOut": "יוצאת...",
+    "notFoundHeading": "ההזמנה לא נמצאה",
+    "notFoundBody": "ייתכן שהקישור שגוי או שההזמנה שייכת לחשבון אחר.",
+    "notFoundCta": "חזרה לחשבון"
+  }
+}

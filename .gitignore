@@ -1,0 +1,76 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (NEVER commit — they contain secrets)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.prod-pull
+.env.prod*
+.env.migration
+# .env.example IS committed (it's the template, no real values)
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local SQLite databases (production runs on Postgres)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Payload local media uploads (production uses Vercel Blob)
+/media/
+/public/media/
+
+# Playwright screenshots
+/tmp/
+
+# Payload-generated TypeScript types (regenerated on every boot)
+/src/payload-types.ts
+
+# Editor
+.idea/
+.vscode/
+
+# Local Claude Code config (worktrees, launch.json, settings)
+.claude/
+
+# git commit message scratch
+.git-commit-msg.txt

@@ -1,0 +1,72 @@
+{
+  "name": "copaia-shop",
+  "version": "1.0.0",
+  "description": "Bilingual (Hebrew + English) e-commerce starter on Next.js 16, Payload CMS 3, and Tailwind v4. RTL-first.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirpache1989-gif/copaia-shop.git"
+  },
+  "homepage": "https://github.com/nirpache1989-gif/copaia-shop",
+  "bugs": {
+    "url": "https://github.com/nirpache1989-gif/copaia-shop/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "payload-cms",
+    "ecommerce",
+    "starter",
+    "i18n",
+    "rtl",
+    "hebrew",
+    "tailwindcss",
+    "typescript"
+  ],
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "node scripts/ensure-importmap.mjs",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "tsc --noEmit && eslint",
+    "seed": "curl -X POST http://localhost:3000/api/dev/seed",
+    "reset-db": "node scripts/reset-db.mjs"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@payloadcms/db-postgres": "3.82.1",
+    "@payloadcms/db-sqlite": "3.82.1",
+    "@payloadcms/next": "3.82.1",
+    "@payloadcms/richtext-lexical": "3.82.1",
+    "@payloadcms/storage-vercel-blob": "3.82.1",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/pg": "^8.20.0",
+    "canvas-confetti": "^1.9.3",
+    "driver.js": "^1.3.1",
+    "graphql": "^16.13.2",
+    "gsap": "^3.14.2",
+    "next": "^16.2.3",
+    "next-intl": "^4.9.0",
+    "payload": "3.82.1",
+    "pg": "^8.20.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hot-toast": "^2.5.1",
+    "resend": "^6.10.0",
+    "sharp": "^0.34.5",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@playwright/browser-chromium": "^1.59.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.2.3",
+    "playwright-core": "^1.59.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
